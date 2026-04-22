@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="FontLens">
+  <rect width="240" height="240" rx="52" fill="oklch(0.62 0.19 255)"/>
+  <path
+    d="M 56 180 L 120 50 L 184 180 M 82 135 L 158 135"
+    stroke="white"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"/>
+</svg>
