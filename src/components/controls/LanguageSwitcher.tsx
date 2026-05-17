@@ -17,7 +17,7 @@ export function LanguageSwitcher() {
           aria-selected={language === l}
           onClick={() => setLanguage(l)}
           className={cn(
-            "text-xs px-2.5 py-1 rounded-full border transition-colors",
+            "text-xs px-2.5 py-1.5 rounded-full border transition-colors",
             language === l
               ? "bg-fg text-bg border-fg"
               : "bg-bg text-fg-muted border-border hover:text-fg",
