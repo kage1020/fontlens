@@ -67,7 +67,8 @@ export function UrlFontForm() {
         Add font
       </button>
       <p className="text-[11px] text-fg-muted">
-        A URL with CORS permissions is required. If it fails, check the headers of the origin server.
+        A URL with CORS permissions is required. If it fails, check the headers of the origin
+        server.
       </p>
     </form>
   );

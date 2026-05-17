@@ -26,7 +26,7 @@ export function ShareButton() {
       type="button"
       onClick={copy}
       disabled={fonts.length === 0}
-      className="text-xs rounded-md border border-border px-3 py-1.5 hover:bg-bg-muted disabled:opacity-40"
+      className="text-xs rounded-md border border-border px-2.5 sm:px-3 py-2 sm:py-1.5 hover:bg-bg-muted disabled:opacity-40"
     >
       {copied ? "Copied" : "Copy URL"}
     </button>

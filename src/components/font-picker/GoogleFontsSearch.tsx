@@ -1,6 +1,6 @@
+import { useMemo, useState } from "react";
 import { useFontAdder } from "@/features/fonts/use-font-adder";
 import { useGoogleFontsCatalog } from "@/features/fonts/use-google-fonts-catalog";
-import { useMemo, useState } from "react";
 
 const POPULAR_FALLBACK = [
   { family: "Inter", variants: ["400", "500", "700"], category: "sans-serif", subsets: ["latin"] },

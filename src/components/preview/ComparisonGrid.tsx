@@ -15,7 +15,8 @@ export function ComparisonGrid({ activeContexts }: Props) {
         <div className="max-w-md">
           <p className="text-base font-medium text-fg">Please add fonts first</p>
           <p className="mt-2 text-sm text-fg-muted">
-            Select Google Fonts, URL, or system fonts from the left panel and arrange at least two to compare.
+            Select Google Fonts, URL, or system fonts from the left panel and arrange at least two
+            to compare.
           </p>
         </div>
       </div>
@@ -23,8 +24,8 @@ export function ComparisonGrid({ activeContexts }: Props) {
   }
 
   return (
-    <section aria-label="Font comparison" className="h-full overflow-auto p-4">
-      <div className="flex flex-col gap-4">
+    <section aria-label="Font comparison" className="h-full overflow-auto p-3 sm:p-4">
+      <div className="flex flex-col gap-3 sm:gap-4">
         {fonts.map((font) => (
           <FontColumn key={font.id} font={font} activeContexts={activeContexts} />
         ))}
